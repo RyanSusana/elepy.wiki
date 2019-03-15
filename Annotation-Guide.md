@@ -2,9 +2,9 @@
 This is a guide to the many available annotations of Elepy.
 
 # Table of Annotations
-* Field Annotations
+* [Field Annotations](#field-annotations)
     * @Identifier
-* RestModel Annotations
+* [RestModel Annotations](#restmodel-annotations)
     * @RestModel
     * @Service
     * @Create
@@ -17,3 +17,7 @@ This is a guide to the many available annotations of Elepy.
 
 
 # Annotations
+
+## Field Annotations
+
+## RestModel Annotations
